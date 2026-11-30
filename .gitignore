@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+tools/p2render/p2render
+tools/p2render/p2render.exe
+styles/previews/

@@ -1,0 +1,192 @@
+{
+  "__name": "typical",
+  "__ping_site0": "baidu.com",
+  "__ping_type0": "icmp",
+  "__ping_site1": "google.hk",
+  "__ping_type1": "tcp",
+  "WanUP": "12.3",
+  "WanDOWN": "128",
+  "WanUP_Unit": "Mbps",
+  "WanDOWN_Unit": "Mbps",
+  "DailyDataUsage": "1.28",
+  "MonthlyDataUsage": "46.72",
+  "Ping0": 28,
+  "Ping0Rate": "100",
+  "Ping1": 64,
+  "Ping1Rate": "97",
+  "PUBLIC_IP": "203.0.113.24",
+  "WAN_IP": "10.102.117.48",
+  "LAN_IP": "172.16.0.1",
+  "WiFiClientsCount": 3,
+  "DHCPClientsCount": 6,
+  "SSID": "photonicat2-4Gh3d69f",
+  "SSID2": "Hai Novotech WiFi_5G",
+  "SimNumber": "13800000000",
+  "SdState": "Yes",
+  "ModemNetworkInfo": "TDD NR5G B.41",
+  "ISPName": "China Mobile",
+  "ModemModel": "RM520N-GL",
+  "NetworkModeLabel": "Eth/5G",
+  "SimState": "Yes",
+  "CpuUsages": [
+    12,
+    4,
+    8,
+    30
+  ],
+  "MemUsage": "0.7/16",
+  "MemUsagePercent": 4.4,
+  "DiskUsagePercent": 18.5,
+  "DiskNvmePresent": false,
+  "DiskNvmePercent": 0,
+  "DiskSDPresent": true,
+  "DiskSDPercent": 62.5,
+  "BoardTemperature": 41,
+  "FanRPM": 0,
+  "Uptime": "2d 5h 12m 30s",
+  "BatterySoc": 69,
+  "BatteryCharging": false,
+  "BatteryVoltage": "7.56",
+  "BatteryWattage": "-4.7",
+  "DCVoltage": "0.0",
+  "RemainingTime": "7:20",
+  "RemainingTime_Unit": "",
+  "OSVersion": "R26.04.1/r7924",
+  "SN": "P27RM045",
+  "ModemSignalStrength": 72,
+  "CellGeneration": "5",
+  "ActiveEgress": "mobile",
+  "GatewayDevice": "mobile",
+  "GpsSpeed": "45",
+  "GpsAlt": "32",
+  "GpsSats": "9/31",
+  "GpsAccuracy": "±4",
+  "GpsFix": "3D",
+  "GpsTrip": "12.4",
+  "GpsLat": "31.2304° N",
+  "GpsLon": "121.4737° E",
+  "__power_samples": [
+    [
+      0,
+      -4.1
+    ],
+    [
+      30,
+      -4.3
+    ],
+    [
+      60,
+      -3.9
+    ],
+    [
+      90,
+      -6.2
+    ],
+    [
+      120,
+      -5.8
+    ],
+    [
+      150,
+      -4.4
+    ],
+    [
+      180,
+      -4.0
+    ],
+    [
+      210,
+      -7.9
+    ],
+    [
+      240,
+      -7.1
+    ],
+    [
+      270,
+      -4.6
+    ],
+    [
+      300,
+      -4.2
+    ],
+    [
+      330,
+      -4.5
+    ],
+    [
+      360,
+      -9.4
+    ],
+    [
+      390,
+      -8.8
+    ],
+    [
+      420,
+      -4.3
+    ],
+    [
+      450,
+      -4.1
+    ],
+    [
+      480,
+      -4.7
+    ],
+    [
+      510,
+      -5.1
+    ],
+    [
+      540,
+      -4.0
+    ],
+    [
+      570,
+      -4.2
+    ],
+    [
+      600,
+      -4.4
+    ],
+    [
+      630,
+      -12.6
+    ],
+    [
+      660,
+      -11.9
+    ],
+    [
+      690,
+      -4.8
+    ],
+    [
+      720,
+      -4.3
+    ],
+    [
+      750,
+      -4.5
+    ],
+    [
+      780,
+      -4.9
+    ],
+    [
+      810,
+      -4.2
+    ],
+    [
+      840,
+      -4.6
+    ],
+    [
+      870,
+      -4.1
+    ]
+  ],
+  "IP_City": "Shanghai",
+  "IP_Country": "CN"
+}

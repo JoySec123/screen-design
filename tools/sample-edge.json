@@ -1,0 +1,180 @@
+{
+  "__name": "edge",
+  "__ping_site0": "baidu.com",
+  "__ping_type0": "icmp",
+  "__ping_site1": "google.hk",
+  "__ping_type1": "tcp",
+  "WanUP": "1e+03",
+  "WanDOWN": "1e+03",
+  "WanUP_Unit": "Mbps",
+  "WanDOWN_Unit": "Mbps",
+  "DailyDataUsage": "9999.99",
+  "MonthlyDataUsage": "12345.67",
+  "Ping0": 999,
+  "Ping0Rate": "1",
+  "Ping1": 1000,
+  "Ping1Rate": "100",
+  "PUBLIC_IP": "255.255.255.255",
+  "WAN_IP": "100.100.100.100",
+  "LAN_IP": "192.168.100.100",
+  "WiFiClientsCount": 100,
+  "DHCPClientsCount": 253,
+  "ModemNetworkInfo": "TDD NR5G B.n41",
+  "ISPName": "China Broadnet",
+  "ModemModel": "RM520N-GL",
+  "NetworkModeLabel": "WiFi/5G",
+  "SimState": "Yes",
+  "CpuUsages": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "MemUsage": "0.1/4",
+  "MemUsagePercent": 2.5,
+  "DiskUsagePercent": 100,
+  "DiskNvmePresent": true,
+  "DiskNvmePercent": 0.5,
+  "DiskSDPresent": true,
+  "DiskSDPercent": 50,
+  "BoardTemperature": -5,
+  "FanRPM": 5999,
+  "Uptime": "999d 23h 59m 59s",
+  "BatterySoc": 1,
+  "BatteryCharging": false,
+  "BatteryVoltage": "6.20",
+  "BatteryWattage": "-18.5",
+  "DCVoltage": "20.0",
+  "RemainingTime": "105:59",
+  "RemainingTime_Unit": "",
+  "OSVersion": "R26.04.1/r7924",
+  "SN": "P27RM045",
+  "ModemSignalStrength": 12,
+  "CellGeneration": "5",
+  "ActiveEgress": "mobile",
+  "GatewayDevice": "mobile",
+  "__power_samples": [
+    [
+      0,
+      -4.1
+    ],
+    [
+      30,
+      -4.3
+    ],
+    [
+      60,
+      -3.9
+    ],
+    [
+      90,
+      -6.2
+    ],
+    [
+      120,
+      -5.8
+    ],
+    [
+      150,
+      -4.4
+    ],
+    [
+      180,
+      -4.0
+    ],
+    [
+      210,
+      -7.9
+    ],
+    [
+      240,
+      -7.1
+    ],
+    [
+      270,
+      -4.6
+    ],
+    [
+      300,
+      -4.2
+    ],
+    [
+      330,
+      -4.5
+    ],
+    [
+      360,
+      -9.4
+    ],
+    [
+      390,
+      -8.8
+    ],
+    [
+      420,
+      -4.3
+    ],
+    [
+      450,
+      -4.1
+    ],
+    [
+      480,
+      -4.7
+    ],
+    [
+      510,
+      -5.1
+    ],
+    [
+      540,
+      -4.0
+    ],
+    [
+      570,
+      -4.2
+    ],
+    [
+      600,
+      -4.4
+    ],
+    [
+      630,
+      -12.6
+    ],
+    [
+      660,
+      -11.9
+    ],
+    [
+      690,
+      -4.8
+    ],
+    [
+      720,
+      -4.3
+    ],
+    [
+      750,
+      -4.5
+    ],
+    [
+      780,
+      -4.9
+    ],
+    [
+      810,
+      -4.2
+    ],
+    [
+      840,
+      -4.6
+    ],
+    [
+      870,
+      -4.1
+    ]
+  ],
+  "IP_City": "San Francisco",
+  "IP_Country": "US"
+}

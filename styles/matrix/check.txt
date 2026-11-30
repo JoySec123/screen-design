@@ -1,0 +1,541 @@
+font      size  ascent  descent  line
+big           25      25        6    31
+clock         20      20        5    25
+clockBold     17      17        4    21
+colossal      62      63       15    78
+gigantic      48      49       12    61
+huge          34      34        8    42
+micro         10      10        2    12
+reg           18      18        4    22
+thin          18      18        4    22
+tiny          12      12        3    15
+unit          15      15        4    19
+unit_cjk      15      15        3    18
+
+pages: 6 (the last one is the GPS page: hidden until GPS is switched on)
+
+colours the SMS and Wi-Fi QR pages take from this template:
+  primary #00FF41  <- page0 #3 (text WanDOWN)
+  accent  #00FF41  <- page0 #0 (fixed_text )
+  data    #96FFB4  <- page0 #1 (text IP_Country)
+
+
+══ sample data "typical" (background #000A02) ══
+── typical · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ traffic_"             23    6  119   16
+   1  text         IP_Country                    149    7   15   12
+   2  fixed_text   "down_mb/s"                    22   28   67   14
+   3  text         WanDOWN                        22   48  106   27
+   4  fixed_text   "up"                           22   87   15   12
+   5  text         WanUP                          84   84   77   15
+   6  fixed_text   "-----------------"            23  115  125    1
+   7  fixed_text   "data_gb"                      22  118   52   15
+   8  fixed_text   "today"                        22  138   38   15
+   9  text         DailyDataUsage                 92  138   40   12
+  10  fixed_text   "month"                        22  162   37   12
+  11  text         MonthlyDataUsage               83  162   58   12
+  12  fixed_text   "-----------------"            23  191  125    1
+  13  fixed_text   "ping_ms"                      23  208   51   15
+  14  fixed_text   "left"                         94  208   28   12
+  15  text         Ping0                          23  226   50   12
+  16  text         RemainingTime                  92  226   45   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── typical · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ net_"                 23    5   89   16
+   1  fixed_text   "public_ip"                    23   25   66   15
+   2  text         PUBLIC_IP                      22   42   90   11
+   3  fixed_text   "location"                     24   67   58   12
+   4  text         IP_Country                    149   67   15   12
+   5  text         IP_City                        22   81   77   15
+   6  fixed_text   "ping: baidu.com"              23  112  112   15
+   7  text         Ping0                          23  131   62   18
+   8  text         Ping0Rate                     137  139   32   11  close to the screen edge (x 137..169)
+   9  fixed_text   "TCP google.hk"                22  164   98   15
+  10  text         Ping1                          23  183   59   18
+  11  text         Ping1Rate                     141  191   24   11
+  12  fixed_text   "-----------------"            23  219  125    1
+  13  fixed_text   "wifi"                         22  230   28   11
+  14  text         WiFiClientsCount              133  230   14   12
+  15  fixed_text   "dhcp"                         22  250   30   15
+  16  text         DHCPClientsCount              134  250   13   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── typical · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ cell_"                23    6   96   16
+   1  fixed_text   "network"                      22   28   53   12
+   2  text         ModemNetworkInfo               22   42   97   12
+   3  fixed_text   "carrier"                      22   74   52   12
+   4  text         ISPName                        22   88  103   11
+   5  fixed_text   "-----------------"            23  121  125    1
+   6  fixed_text   "modem"                        22  128   38   12
+   7  text         ModemModel                     23  142   66   12
+   8  fixed_text   "wan"                          22  173   22    9
+   9  text         NetworkModeLabel               23  184   44   14
+  10  fixed_text   "sim"                          22  212   23   12
+  11  text         SimState                       22  226   22   12
+  12  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  13  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  14  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  15  fixed_text   "F"                            11  240    6   11
+
+── typical · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ sys_"                 23    6   89   16
+   1  icon         assets/svg/cpu.svg             22   36   16   16
+   2  cpu_bars     cpu_bars CpuUsages             42   22  123   44
+   3  icon         assets/svg/mem.svg             22   79   16   16
+   4  hbar         hbar MemUsagePercent "0.7/16…  42   76  123   22
+   5  icon         assets/svg/disk.svg            22  113   16   16
+   6  disk_bars    disk_bars                      42  110  123   22
+   7  fixed_text   "-----------------"            23  159  125    1
+   8  fixed_text   "temp"                         22  169   30   14
+   9  fixed_text   "fan_rpm"                      97  168   52   15
+  10  text         BoardTemperature               22  186   39   12
+  11  text         FanRPM                         97  186   13   12
+  12  fixed_text   "uptime"                       22  216   45   15
+  13  text         Uptime                         22  234   97   12
+  14  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  15  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  16  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  17  fixed_text   "F"                            11  240    6   11
+
+── typical · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ power_"               23    6  104   16
+   1  fixed_text   "batt_left"                    23   28   66   14
+   2  text         RemainingTime                  22   48   85   24
+   3  fixed_text   "-----------------"            23  107  125    1
+   4  fixed_text   "battery"                      23  108   52   15
+   5  hbar         hbar BatterySoc "69%"          22  126  143   22
+   6  fixed_text   "volts"                        22  166   37   12
+   7  text         BatteryVoltage                 95  166   62   12
+   8  fixed_text   "watts"                        22  191   37   11
+   9  text         BatteryWattage                100  190   56   12
+  10  fixed_text   "dc_in"                        22  214   37   14
+  11  text         DCVoltage                     102  214   49   12
+  12  fixed_text   "os"                           22  237   15    9
+  13  text         OSVersion                      47  234  104   14
+  14  fixed_text   "sn"                           22  253   15    9
+  15  text         SN                             47  250   59   12
+  16  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  17  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  18  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  19  fixed_text   "F"                            11  240    6   11
+
+── typical · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                       38   54   93   58
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                         32  127   39   18
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                       125  129   30    8
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                    32  159   35   12
+   8  text         GpsFix                        102  161   25   10
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                        32  191   60   12
+  11  text         GpsLat                         10  221   93   10
+  12  text         GpsLon                         10  247   93   10
+
+→ typical: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\matrix\typical
+
+══ sample data "edge" (background #000A02) ══
+── edge · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ traffic_"             23    6  119   16
+   1  text         IP_Country                    149    7   15   12
+   2  fixed_text   "down_mb/s"                    22   28   67   14
+   3  text         WanDOWN                        22   48  145   27
+   4  fixed_text   "up"                           22   87   15   12
+   5  text         WanUP                          75   84   94   15  close to the screen edge (x 75..169)
+   6  fixed_text   "-----------------"            23  115  125    1
+   7  fixed_text   "data_gb"                      22  118   52   15
+   8  fixed_text   "today"                        22  138   38   15
+   9  text         DailyDataUsage                 65  138   93   12
+  10  fixed_text   "month"                        22  162   37   12
+  11  text         MonthlyDataUsage               64  162   95   12
+  12  fixed_text   "-----------------"            23  191  125    1
+  13  fixed_text   "ping_ms"                      23  208   51   15
+  14  fixed_text   "left"                         94  208   28   12
+  15  text         Ping0                          22  226   66   12
+  16  text         RemainingTime                  92  226   71   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── edge · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ net_"                 23    5   89   16
+   1  fixed_text   "public_ip"                    23   25   66   15
+   2  text         PUBLIC_IP                      22   42  112   11
+   3  fixed_text   "location"                     24   67   58   12
+   4  text         IP_Country                    149   67   15   12
+   5  text         IP_City                        22   81  121   11
+   6  fixed_text   "ping: baidu.com"              23  112  112   15
+   7  text         Ping0                          23  131   82   18
+   8  text         Ping0Rate                     144  139   17   11
+   9  fixed_text   "TCP google.hk"                22  164   98   15
+  10  text         Ping1                          22  183   93   18
+  11  text         Ping1Rate                     137  191   32   11  close to the screen edge (x 137..169)
+  12  fixed_text   "-----------------"            23  219  125    1
+  13  fixed_text   "wifi"                         22  230   28   11
+  14  text         WiFiClientsCount              122  230   36   12
+  15  fixed_text   "dhcp"                         22  250   30   15
+  16  text         DHCPClientsCount              119  250   43   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── edge · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ cell_"                23    6   96   16
+   1  fixed_text   "network"                      22   28   53   12
+   2  text         ModemNetworkInfo               22   42  105   12
+   3  fixed_text   "carrier"                      22   74   52   12
+   4  text         ISPName                        22   88  129   11
+   5  fixed_text   "-----------------"            23  121  125    1
+   6  fixed_text   "modem"                        22  128   38   12
+   7  text         ModemModel                     23  142   66   12
+   8  fixed_text   "wan"                          22  173   22    9
+   9  text         NetworkModeLabel               22  184   52   14
+  10  fixed_text   "sim"                          22  212   23   12
+  11  text         SimState                       22  226   22   12
+  12  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  13  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  14  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  15  fixed_text   "F"                            11  240    6   11
+
+── edge · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ sys_"                 23    6   89   16
+   1  icon         assets/svg/cpu.svg             22   36   16   16
+   2  cpu_bars     cpu_bars CpuUsages             42   22  123   44
+   3  icon         assets/svg/mem.svg             22   79   16   16
+   4  hbar         hbar MemUsagePercent "0.1/4G…  42   76  123   22
+   5  icon         assets/svg/disk.svg            22  113   16   16
+   6  disk_bars    disk_bars                      42  110  123   22
+   7  fixed_text   "-----------------"            23  159  125    1
+   8  fixed_text   "temp"                         22  169   30   14
+   9  fixed_text   "fan_rpm"                      97  168   52   15
+  10  text         BoardTemperature               23  186   42   12
+  11  text         FanRPM                         97  186   58   12
+  12  fixed_text   "uptime"                       22  216   45   15
+  13  text         Uptime                         22  234  120   12
+  14  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  15  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  16  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  17  fixed_text   "F"                            11  240    6   11
+
+── edge · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ power_"               23    6  104   16
+   1  fixed_text   "batt_left"                    23   28   66   14
+   2  text         RemainingTime                  22   48  133   24
+   3  fixed_text   "-----------------"            23  107  125    1
+   4  fixed_text   "battery"                      23  108   52   15
+   5  hbar         hbar BatterySoc "1%"           22  126  143   22
+   6  fixed_text   "volts"                        22  166   37   12
+   7  text         BatteryVoltage                 95  166   64   12
+   8  fixed_text   "watts"                        22  191   37   11
+   9  text         BatteryWattage                 94  190   68   12
+  10  fixed_text   "dc_in"                        22  214   37   14
+  11  text         DCVoltage                      95  214   64   12
+  12  fixed_text   "os"                           22  237   15    9
+  13  text         OSVersion                      47  234  104   14
+  14  fixed_text   "sn"                           22  253   15    9
+  15  text         SN                             47  250   59   12
+  16  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  17  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  18  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  19  fixed_text   "F"                            11  240    6   11
+
+── edge · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ edge: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\matrix\edge
+
+══ sample data "worst" (background #000A02) ══
+── worst · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ traffic_"             23    6  119   16
+   1  text         IP_Country                    149    7   15   11
+   2  fixed_text   "down_mb/s"                    22   28   67   14
+   3  text         WanDOWN                        23   48  119   27
+   4  fixed_text   "up"                           22   87   15   12
+   5  text         WanUP                          82   84   81   15
+   6  fixed_text   "-----------------"            23  115  125    1
+   7  fixed_text   "data_gb"                      22  118   52   15
+   8  fixed_text   "today"                        22  138   38   15
+   9  text         DailyDataUsage                 78  138   68   12
+  10  fixed_text   "month"                        22  162   37   12
+  11  text         MonthlyDataUsage               70  162   84   12
+  12  fixed_text   "-----------------"            23  191  125    1
+  13  fixed_text   "ping_ms"                      23  208   51   15
+  14  fixed_text   "left"                         94  208   28   12
+  15  text         Ping0                          22  226   58   12
+  16  text         RemainingTime                  92  226   56   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── worst · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ net_"                 23    5   89   16
+   1  fixed_text   "public_ip"                    23   25   66   15  OVERLAP with #2
+   2  text         PUBLIC_IP                      22   37  143   18  TICKER 293px wide in 143px: scrolls; OVERLAP with #1
+   3  fixed_text   "location"                     24   67   58   12  OVERLAP with #5
+   4  text         IP_Country                    149   67   15   11  OVERLAP with #5
+   5  text         IP_City                        22   77  143   19  TICKER 151px wide in 143px: scrolls; OVERLAP with #3; OVERLAP with #4
+   6  fixed_text   "ping: baidu.com"              23  112  112   15
+   7  text         Ping0                          23  131   71   18
+   8  text         Ping0Rate                     137  139   32   11  close to the screen edge (x 137..169)
+   9  fixed_text   "TCP google.hk"                22  164   98   15
+  10  text         Ping1                          23  183   19   18  timeout: drawn as a red X
+  11  text         Ping1Rate                     141  191   24   11
+  12  fixed_text   "-----------------"            23  219  125    1
+  13  fixed_text   "wifi"                         22  230   28   11
+  14  text         WiFiClientsCount              128  230   25   12
+  15  fixed_text   "dhcp"                         22  250   30   15
+  16  text         DHCPClientsCount              123  250   35   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── worst · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ cell_"                23    6   96   16
+   1  fixed_text   "network"                      22   28   53   12
+   2  text         ModemNetworkInfo               23   42  119   12
+   3  fixed_text   "carrier"                      22   74   52   12
+   4  text         ISPName                        23   87   59   14
+   5  fixed_text   "-----------------"            23  121  125    1
+   6  fixed_text   "modem"                        22  128   38   12
+   7  text         ModemModel                     23  142   66   12
+   8  fixed_text   "wan"                          22  173   22    9
+   9  text         NetworkModeLabel               23  184   81   14
+  10  fixed_text   "sim"                          22  212   23   12
+  11  text         SimState                       22  226   15   12
+  12  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  13  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  14  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  15  fixed_text   "F"                            11  240    6   11
+
+── worst · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ sys_"                 23    6   89   16
+   1  icon         assets/svg/cpu.svg             22   36   16   16
+   2  cpu_bars     cpu_bars CpuUsages             42   22  123   44
+   3  icon         assets/svg/mem.svg             22   79   16   16
+   4  hbar         hbar MemUsagePercent "15.9/1…  42   76  123   22
+   5  icon         assets/svg/disk.svg            22  113   16   16
+   6  disk_bars    disk_bars                      42  110  123   22
+   7  fixed_text   "-----------------"            23  159  125    1
+   8  fixed_text   "temp"                         22  169   30   14
+   9  fixed_text   "fan_rpm"                      97  168   52   15
+  10  text         BoardTemperature               22  186   46   12
+  11  text         FanRPM                         96  186   59   12
+  12  fixed_text   "uptime"                       22  216   45   15
+  13  text         Uptime                         22  234  120   12
+  14  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  15  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  16  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  17  fixed_text   "F"                            11  240    6   11
+
+── worst · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ power_"               23    6  104   16
+   1  fixed_text   "batt_left"                    23   28   66   14
+   2  text         RemainingTime                  22   48  104   24
+   3  fixed_text   "-----------------"            23  107  125    1
+   4  fixed_text   "battery"                      23  108   52   15
+   5  hbar         hbar BatterySoc "100%"         22  126  143   22
+   6  fixed_text   "volts"                        22  166   37   12
+   7  text         BatteryVoltage                 96  166   62   12
+   8  fixed_text   "watts"                        22  191   37   11
+   9  text         BatteryWattage                104  190   48   12
+  10  fixed_text   "dc_in"                        22  214   37   14
+  11  text         DCVoltage                      98  214   57   12
+  12  fixed_text   "os"                           22  237   15    9
+  13  text         OSVersion                      46  230  119   18  TICKER 195px wide in 119px: scrolls
+  14  fixed_text   "sn"                           22  253   15    9
+  15  text         SN                             47  250  111   12
+  16  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  17  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  18  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  19  fixed_text   "F"                            11  240    6   11
+
+── worst · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ worst: 6 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\matrix\worst
+
+══ sample data "spare" (background #000A02) ══
+── spare · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ traffic_"             23    6  119   16
+   1  text         IP_Country                      -    -    -    -  no sample value; hidden: nothing to show
+   2  fixed_text   "down_mb/s"                    22   28   67   14
+   3  text         WanDOWN                        23   48  128   27
+   4  fixed_text   "up"                           22   87   15   12
+   5  text         WanUP                          81   84   84   15
+   6  fixed_text   "-----------------"            23  115  125    1
+   7  fixed_text   "data_gb"                      22  118   52   15
+   8  fixed_text   "today"                        22  138   38   15
+   9  text         DailyDataUsage                 89  138   47   12
+  10  fixed_text   "month"                        22  162   37   12
+  11  text         MonthlyDataUsage               89  162   47   12
+  12  fixed_text   "-----------------"            23  191  125    1
+  13  fixed_text   "ping_ms"                      23  208   51   15
+  14  fixed_text   "left"                         94  208   28   12
+  15  text         Ping0                          22  226   14   12  timeout: drawn as a red X
+  16  text         RemainingTime                   -    -    -    -  hidden: nothing to show
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── spare · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ net_"                 23    5   89   16
+   1  fixed_text   "public_ip"                    23   25   66   15
+   2  text         PUBLIC_IP                      22   41   23   14
+   3  fixed_text   "location"                     24   67   58   12
+   4  text         IP_Country                      -    -    -    -  no sample value; hidden: nothing to show
+   5  text         IP_City                         -    -    -    -  no sample value; hidden: nothing to show
+   6  fixed_text   "ping: baidu.com"              23  112  112   15
+   7  text         Ping0                          23  131   19   18  timeout: drawn as a red X
+   8  text         Ping0Rate                     144  139   17   11
+   9  fixed_text   "TCP google.hk"                22  164   98   15
+  10  text         Ping1                          23  183   41   18
+  11  text         Ping1Rate                     141  191   24   11
+  12  fixed_text   "-----------------"            23  219  125    1
+  13  fixed_text   "wifi"                         22  230   28   11
+  14  text         WiFiClientsCount              134  230   13   12
+  15  fixed_text   "dhcp"                         22  250   30   15
+  16  text         DHCPClientsCount              134  250   13   12
+  17  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  18  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  19  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  20  fixed_text   "F"                            11  240    6   11
+
+── spare · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ cell_"                23    6   96   16
+   1  fixed_text   "network"                      22   28   53   12
+   2  text         ModemNetworkInfo                -    -    -    -  hidden: nothing to show
+   3  fixed_text   "carrier"                      22   74   52   12
+   4  text         ISPName                        22   89   32   10
+   5  fixed_text   "-----------------"            23  121  125    1
+   6  fixed_text   "modem"                        22  128   38   12
+   7  text         ModemModel                     23  142   66   12
+   8  fixed_text   "wan"                          22  173   22    9
+   9  text         NetworkModeLabel               22  184   15   12
+  10  fixed_text   "sim"                          22  212   23   12
+  11  text         SimState                       22  226   15   12
+  12  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  13  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  14  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  15  fixed_text   "F"                            11  240    6   11
+
+── spare · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ sys_"                 23    6   89   16
+   1  icon         assets/svg/cpu.svg             22   36   16   16
+   2  cpu_bars     cpu_bars CpuUsages             42   22  123   44
+   3  icon         assets/svg/mem.svg             22   79   16   16
+   4  hbar         hbar MemUsagePercent "0.6/4G…  42   76  123   22
+   5  icon         assets/svg/disk.svg            22  113   16   16
+   6  disk_bars    disk_bars                      42  110  123   22
+   7  fixed_text   "-----------------"            23  159  125    1
+   8  fixed_text   "temp"                         22  169   30   14
+   9  fixed_text   "fan_rpm"                      97  168   52   15
+  10  text         BoardTemperature               23  186   33   12
+  11  text         FanRPM                         97  186   38   12
+  12  fixed_text   "uptime"                       22  216   45   15
+  13  text         Uptime                         22  235   22   11
+  14  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  15  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  16  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  17  fixed_text   "F"                            11  240    6   11
+
+── spare · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   "pcat:~$ power_"               23    6  104   16
+   1  fixed_text   "batt_left"                    23   28   66   14
+   2  text         RemainingTime                   -    -    -    -  hidden: nothing to show
+   3  fixed_text   "-----------------"            23  107  125    1
+   4  fixed_text   "battery"                      23  108   52   15
+   5  hbar         hbar BatterySoc "12%"          22  126  143   22
+   6  fixed_text   "volts"                        22  166   37   12
+   7  text         BatteryVoltage                100  166   54   12
+   8  fixed_text   "watts"                        22  191   37   11
+   9  text         BatteryWattage                102  190   52   12
+  10  fixed_text   "dc_in"                        22  214   37   14
+  11  text         DCVoltage                      85  214   84   12  close to the screen edge (x 85..169)
+  12  fixed_text   "os"                           22  237   15    9
+  13  text         OSVersion                      46  234   23   14
+  14  fixed_text   "sn"                           22  253   15    9
+  15  text         SN                             46  250   52   12
+  16  vtext        "7F0A3E91C4D2B6058136"          1    7    8  239  close to the screen edge (x 1..9)
+  17  fixed_text   "9"                             1  247    7   11  close to the screen edge (x 1..8)
+  18  vtext        "A39E5C0B7F21D4806E5"          10   12    8  228
+  19  fixed_text   "F"                            11  240    6   11
+
+── spare · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ spare: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\matrix\spare

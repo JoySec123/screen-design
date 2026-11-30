@@ -1,0 +1,178 @@
+{
+  "__name": "spare",
+  "__ping_site0": "baidu.com",
+  "__ping_type0": "icmp",
+  "__ping_site1": "google.hk",
+  "__ping_type1": "tcp",
+  "WanUP": "0.05",
+  "WanDOWN": "0.00",
+  "WanUP_Unit": "Mbps",
+  "WanDOWN_Unit": "Mbps",
+  "DailyDataUsage": "0.00",
+  "MonthlyDataUsage": "0.00",
+  "Ping0": -1,
+  "Ping0Rate": "0",
+  "Ping1": 9,
+  "Ping1Rate": "88",
+  "PUBLIC_IP": "N/A",
+  "WAN_IP": "N/A",
+  "LAN_IP": "10.0.0.1",
+  "WiFiClientsCount": 0,
+  "DHCPClientsCount": 0,
+  "ModemNetworkInfo": "",
+  "ISPName": "N/A",
+  "ModemModel": "RM520N-GL",
+  "NetworkModeLabel": "5G",
+  "SimState": "No",
+  "CpuUsages": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "MemUsage": "0.6/4",
+  "MemUsagePercent": 15,
+  "DiskUsagePercent": 8,
+  "DiskNvmePresent": false,
+  "DiskNvmePercent": 0,
+  "DiskSDPresent": false,
+  "DiskSDPercent": 0,
+  "BoardTemperature": 0,
+  "FanRPM": "N/A",
+  "Uptime": "48s",
+  "BatterySoc": 12,
+  "BatteryCharging": false,
+  "BatteryVoltage": "N/A",
+  "BatteryWattage": "0.0",
+  "DCVoltage": -9999,
+  "RemainingTime": "",
+  "RemainingTime_Unit": "",
+  "OSVersion": "N/A",
+  "SN": "unknown",
+  "ModemSignalStrength": 50,
+  "CellGeneration": "5",
+  "ActiveEgress": "mobile",
+  "GatewayDevice": "mobile",
+  "__power_samples": [
+    [
+      0,
+      -4.1
+    ],
+    [
+      30,
+      -4.3
+    ],
+    [
+      60,
+      -3.9
+    ],
+    [
+      90,
+      -6.2
+    ],
+    [
+      120,
+      -5.8
+    ],
+    [
+      150,
+      -4.4
+    ],
+    [
+      180,
+      -4.0
+    ],
+    [
+      210,
+      -7.9
+    ],
+    [
+      240,
+      -7.1
+    ],
+    [
+      270,
+      -4.6
+    ],
+    [
+      300,
+      -4.2
+    ],
+    [
+      330,
+      -4.5
+    ],
+    [
+      360,
+      -9.4
+    ],
+    [
+      390,
+      -8.8
+    ],
+    [
+      420,
+      -4.3
+    ],
+    [
+      450,
+      -4.1
+    ],
+    [
+      480,
+      -4.7
+    ],
+    [
+      510,
+      -5.1
+    ],
+    [
+      540,
+      -4.0
+    ],
+    [
+      570,
+      -4.2
+    ],
+    [
+      600,
+      -4.4
+    ],
+    [
+      630,
+      -12.6
+    ],
+    [
+      660,
+      -11.9
+    ],
+    [
+      690,
+      -4.8
+    ],
+    [
+      720,
+      -4.3
+    ],
+    [
+      750,
+      -4.5
+    ],
+    [
+      780,
+      -4.9
+    ],
+    [
+      810,
+      -4.2
+    ],
+    [
+      840,
+      -4.6
+    ],
+    [
+      870,
+      -4.1
+    ]
+  ]
+}

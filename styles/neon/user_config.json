@@ -1,0 +1,1989 @@
+{
+  "custom_theme": {
+    "bg": [
+      6,
+      9,
+      26
+    ],
+    "bgOn": false,
+    "colors": {
+      "accent": [
+        102,
+        255,
+        55
+      ],
+      "data": [
+        255,
+        224,
+        231
+      ],
+      "primary": [
+        255,
+        31,
+        84
+      ]
+    },
+    "name": "Retro Nebula"
+  },
+  "display_template": {
+    "bg_color": [
+      10,
+      4,
+      22
+    ],
+    "elements": {
+      "page0": [
+        {
+          "type": "fixed_text",
+          "label": "TRAFFIC",
+          "position": {
+            "x": 10,
+            "y": 3
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "logo",
+          "icon_path": "assets/svg/logoLarge.svg",
+          "position": {
+            "x": 144,
+            "y": 0
+          },
+          "color": [
+            44,
+            26,
+            88
+          ],
+          "enable": 1,
+          "size": {
+            "width": 18,
+            "height": 21
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "DOWNLOAD MBPS",
+          "position": {
+            "x": 10,
+            "y": 23
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "Down arrow",
+          "icon_path": "assets/svg/down_trig.svg",
+          "position": {
+            "x": 140,
+            "y": 26
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "WAN Speed Down",
+          "position": {
+            "x": 10,
+            "y": 32
+          },
+          "font": "gigantic",
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "units": "Mbps",
+          "data_key": "WanDOWN",
+          "units_font": "tiny",
+          "enable": 1,
+          "units_dy": 400
+        },
+        {
+          "type": "fixed_text",
+          "label": "UPLOAD",
+          "position": {
+            "x": 10,
+            "y": 86
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "WAN Speed Up",
+          "position": {
+            "x": 104,
+            "y": 82
+          },
+          "font": "reg",
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "units": "Mbps",
+          "data_key": "WanUP",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 114
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 115
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 116
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "DATA USAGE (GB)",
+          "position": {
+            "x": 10,
+            "y": 125
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "TODAY",
+          "position": {
+            "x": 10,
+            "y": 150
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Daily Data Usage",
+          "position": {
+            "x": 120,
+            "y": 146
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "DailyDataUsage",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "MONTH",
+          "position": {
+            "x": 10,
+            "y": 176
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Monthly Data Usage",
+          "position": {
+            "x": 120,
+            "y": 172
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "MonthlyDataUsage",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 204
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 205
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 206
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "PING",
+          "position": {
+            "x": 10,
+            "y": 215
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Ping",
+          "position": {
+            "x": 10,
+            "y": 232
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": "ms",
+          "data_key": "Ping0",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "TIME LEFT",
+          "position": {
+            "x": 90,
+            "y": 215
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Remaining",
+          "position": {
+            "x": 90,
+            "y": 232
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "RemainingTime",
+          "units_font": "tiny",
+          "enable": 1
+        }
+      ],
+      "page1": [
+        {
+          "type": "fixed_text",
+          "label": "CONNECTIVITY",
+          "position": {
+            "x": 10,
+            "y": 2
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "logo",
+          "icon_path": "assets/svg/logoLarge.svg",
+          "position": {
+            "x": 144,
+            "y": 0
+          },
+          "color": [
+            44,
+            26,
+            88
+          ],
+          "enable": 1,
+          "size": {
+            "width": 18,
+            "height": 21
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "PUBLIC IP",
+          "position": {
+            "x": 10,
+            "y": 134
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "public",
+          "position": {
+            "x": 10,
+            "y": 147
+          },
+          "font": "tiny",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "PUBLIC_IP",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "LOCATION",
+          "position": {
+            "x": 10,
+            "y": 171
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "IP_Country",
+          "position": {
+            "x": 150,
+            "y": 171
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "data_key": "IP_Country",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "IP_City",
+          "position": {
+            "x": 10,
+            "y": 184
+          },
+          "font": "unit",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "IP_City",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "[ping_site0]",
+          "position": {
+            "x": 10,
+            "y": 21
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Ping0",
+          "position": {
+            "x": 10,
+            "y": 35
+          },
+          "font": "big",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": "ms",
+          "data_key": "Ping0",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Rate0",
+          "position": {
+            "x": 130,
+            "y": 45
+          },
+          "font": "unit",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "units": "%",
+          "data_key": "Ping0Rate",
+          "units_font": "unit",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "[ping_site1]",
+          "position": {
+            "x": 10,
+            "y": 70
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Ping1",
+          "position": {
+            "x": 10,
+            "y": 84
+          },
+          "font": "big",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": "ms",
+          "data_key": "Ping1",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Rate1",
+          "position": {
+            "x": 130,
+            "y": 94
+          },
+          "font": "unit",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "units": "%",
+          "data_key": "Ping1Rate",
+          "units_font": "unit",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 124
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 125
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 126
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 210
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 211
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 212
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "WIFI CLIENTS",
+          "position": {
+            "x": 10,
+            "y": 222
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "WiFi Clients",
+          "position": {
+            "x": 140,
+            "y": 218
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "WiFiClientsCount",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "DHCP CLIENTS",
+          "position": {
+            "x": 10,
+            "y": 246
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "DHCP Clients",
+          "position": {
+            "x": 140,
+            "y": 242
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "DHCPClientsCount",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        }
+      ],
+      "page2": [
+        {
+          "type": "fixed_text",
+          "label": "CELLULAR",
+          "position": {
+            "x": 10,
+            "y": 3
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "logo",
+          "icon_path": "assets/svg/logoLarge.svg",
+          "position": {
+            "x": 144,
+            "y": 0
+          },
+          "color": [
+            44,
+            26,
+            88
+          ],
+          "enable": 1,
+          "size": {
+            "width": 18,
+            "height": 21
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "NETWORK",
+          "position": {
+            "x": 10,
+            "y": 25
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Cell Band",
+          "position": {
+            "x": 10,
+            "y": 43
+          },
+          "font": "unit",
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "data_key": "ModemNetworkInfo",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "CARRIER",
+          "position": {
+            "x": 10,
+            "y": 80
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "ISP",
+          "position": {
+            "x": 10,
+            "y": 97
+          },
+          "font": "unit",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "ISPName",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 126
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 127
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 128
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "MODEM",
+          "position": {
+            "x": 10,
+            "y": 138
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "celldev",
+          "position": {
+            "x": 10,
+            "y": 153
+          },
+          "font": "unit",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "ModemModel",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "WAN MODE",
+          "position": {
+            "x": 10,
+            "y": 182
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "WAN Mode",
+          "position": {
+            "x": 10,
+            "y": 197
+          },
+          "font": "unit",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "NetworkModeLabel",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "SIM",
+          "position": {
+            "x": 10,
+            "y": 226
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "SIM:",
+          "position": {
+            "x": 10,
+            "y": 241
+          },
+          "font": "unit",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "SimState",
+          "units_font": "tiny",
+          "enable": 1
+        }
+      ],
+      "page3": [
+        {
+          "type": "fixed_text",
+          "label": "SYSTEM",
+          "position": {
+            "x": 10,
+            "y": 3
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "logo",
+          "icon_path": "assets/svg/logoLarge.svg",
+          "position": {
+            "x": 144,
+            "y": 0
+          },
+          "color": [
+            44,
+            26,
+            88
+          ],
+          "enable": 1,
+          "size": {
+            "width": 18,
+            "height": 21
+          }
+        },
+        {
+          "type": "icon",
+          "label": "cpu",
+          "icon_path": "assets/svg/cpu.svg",
+          "position": {
+            "x": 10,
+            "y": 35
+          },
+          "size": {
+            "width": 18,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "cpu_bars",
+          "label": "CPU cores",
+          "position": {
+            "x": 32,
+            "y": 22
+          },
+          "data_key": "CpuUsages",
+          "size": {
+            "width": 130,
+            "height": 44
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "mem",
+          "icon_path": "assets/svg/mem.svg",
+          "position": {
+            "x": 10,
+            "y": 78
+          },
+          "size": {
+            "width": 18,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "hbar",
+          "label": "Memory",
+          "position": {
+            "x": 32,
+            "y": 76
+          },
+          "data_key": "MemUsagePercent",
+          "label_data_key": "MemUsage",
+          "units": "GB",
+          "size": {
+            "width": 130,
+            "height": 22
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "disk",
+          "icon_path": "assets/svg/disk.svg",
+          "position": {
+            "x": 10,
+            "y": 112
+          },
+          "size": {
+            "width": 18,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "disk_bars",
+          "label": "Storage",
+          "position": {
+            "x": 32,
+            "y": 110
+          },
+          "size": {
+            "width": 130,
+            "height": 22
+          },
+          "color": [
+            138,
+            63,
+            252
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 150
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 151
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 152
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "TEMP",
+          "position": {
+            "x": 10,
+            "y": 162
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Temp",
+          "position": {
+            "x": 10,
+            "y": 178
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": " °C",
+          "data_key": "BoardTemperature",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "FAN RPM",
+          "position": {
+            "x": 92,
+            "y": 162
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Fan",
+          "position": {
+            "x": 92,
+            "y": 178
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "FanRPM",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "UPTIME",
+          "position": {
+            "x": 10,
+            "y": 220
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "lan",
+          "position": {
+            "x": 10,
+            "y": 237
+          },
+          "font": "tiny",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "Uptime",
+          "units_font": "tiny",
+          "enable": 1
+        }
+      ],
+      "page4": [
+        {
+          "type": "fixed_text",
+          "label": "POWER",
+          "position": {
+            "x": 10,
+            "y": 3
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "logo",
+          "icon_path": "assets/svg/logoLarge.svg",
+          "position": {
+            "x": 144,
+            "y": 0
+          },
+          "color": [
+            44,
+            26,
+            88
+          ],
+          "enable": 1,
+          "size": {
+            "width": 18,
+            "height": 21
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "TIME LEFT",
+          "position": {
+            "x": 10,
+            "y": 25
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Remaining",
+          "position": {
+            "x": 10,
+            "y": 40
+          },
+          "font": "huge",
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "units": "",
+          "data_key": "RemainingTime",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 94
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 95
+          },
+          "color": [
+            124,
+            58,
+            237
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "icon",
+          "label": "rule",
+          "icon_path": "assets/svg/hline.svg",
+          "position": {
+            "x": 10,
+            "y": 96
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1,
+          "size": {
+            "width": 152,
+            "height": 1
+          }
+        },
+        {
+          "type": "fixed_text",
+          "label": "BATTERY",
+          "position": {
+            "x": 10,
+            "y": 106
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "hbar",
+          "label": "Battery",
+          "position": {
+            "x": 10,
+            "y": 122
+          },
+          "data_key": "BatterySoc",
+          "label_data_key": "BatterySoc",
+          "units": "%",
+          "size": {
+            "width": 152,
+            "height": 22
+          },
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "VOLTAGE",
+          "position": {
+            "x": 10,
+            "y": 166
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Batt_v",
+          "position": {
+            "x": 120,
+            "y": 162
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": " V",
+          "data_key": "BatteryVoltage",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "POWER",
+          "position": {
+            "x": 10,
+            "y": 192
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Batt",
+          "position": {
+            "x": 120,
+            "y": 188
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": " W",
+          "data_key": "BatteryWattage",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "DC INPUT",
+          "position": {
+            "x": 10,
+            "y": 218
+          },
+          "font": "tiny",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "dc",
+          "position": {
+            "x": 120,
+            "y": 214
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "units": " V",
+          "data_key": "DCVoltage",
+          "units_font": "tiny",
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "OS",
+          "position": {
+            "x": 10,
+            "y": 242
+          },
+          "font": "micro",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "OS Version",
+          "position": {
+            "x": 38,
+            "y": 242
+          },
+          "font": "micro",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "data_key": "OSVersion",
+          "units_font": "micro",
+          "enable": 1
+        },
+        {
+          "type": "fixed_text",
+          "label": "SN",
+          "position": {
+            "x": 10,
+            "y": 253
+          },
+          "font": "micro",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "SN",
+          "position": {
+            "x": 38,
+            "y": 253
+          },
+          "font": "micro",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "data_key": "SN",
+          "units_font": "micro",
+          "enable": 1
+        }
+      ],
+      "page5": [
+        {
+          "type": "graph",
+          "label": "Heading",
+          "position": {
+            "x": 0,
+            "y": 4
+          },
+          "size": {
+            "width": 172,
+            "height": 46
+          },
+          "color": [
+            0,
+            229,
+            255
+          ],
+          "graph_config": {
+            "graph_type": "gps_compass"
+          },
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "GPS Speed",
+          "position": {
+            "x": 86,
+            "y": 35
+          },
+          "font": "colossal",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "GpsSpeed",
+          "units_font": "tiny",
+          "units": "km/h",
+          "units_below": 5,
+          "align": "center",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "mountain",
+          "icon_path": "assets/svg/mountain.svg",
+          "position": {
+            "x": 6,
+            "y": 129
+          },
+          "size": {
+            "width": 22,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Altitude",
+          "position": {
+            "x": 31,
+            "y": 120
+          },
+          "font": "big",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "GpsAlt",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "satellite",
+          "icon_path": "assets/svg/satellite.svg",
+          "position": {
+            "x": 103,
+            "y": 128
+          },
+          "size": {
+            "width": 18,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Sats",
+          "position": {
+            "x": 125,
+            "y": 125
+          },
+          "font": "tiny",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "GpsSats",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "crosshair",
+          "icon_path": "assets/svg/crosshair.svg",
+          "position": {
+            "x": 8,
+            "y": 157
+          },
+          "size": {
+            "width": 19,
+            "height": 19
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Accuracy",
+          "position": {
+            "x": 32,
+            "y": 153
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "GpsAccuracy",
+          "units_font": "tiny",
+          "units": "m",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Fix",
+          "position": {
+            "x": 102,
+            "y": 156
+          },
+          "font": "unit",
+          "color": [
+            255,
+            46,
+            151
+          ],
+          "data_key": "GpsFix",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "icon",
+          "label": "route",
+          "icon_path": "assets/svg/route.svg",
+          "position": {
+            "x": 6,
+            "y": 187
+          },
+          "size": {
+            "width": 22,
+            "height": 18
+          },
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Trip",
+          "position": {
+            "x": 32,
+            "y": 185
+          },
+          "font": "reg",
+          "color": [
+            246,
+            242,
+            255
+          ],
+          "data_key": "GpsTrip",
+          "units_font": "tiny",
+          "units": "km",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Lat",
+          "position": {
+            "x": 10,
+            "y": 216
+          },
+          "font": "unit",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "data_key": "GpsLat",
+          "units_font": "tiny",
+          "enable": 1
+        },
+        {
+          "type": "text",
+          "label": "Lon",
+          "position": {
+            "x": 10,
+            "y": 242
+          },
+          "font": "unit",
+          "color": [
+            160,
+            139,
+            224
+          ],
+          "data_key": "GpsLon",
+          "units_font": "tiny",
+          "enable": 1
+        }
+      ]
+    }
+  },
+  "ping_site0": "baidu.com",
+  "ping_type0": "icmp",
+  "ping_site1": "google.hk",
+  "ping_type1": "tcp",
+  "screen_dimmer_time_on_battery_seconds": 60,
+  "screen_dimmer_time_on_dc_seconds": 86400,
+  "screen_max_brightness": 100,
+  "screen_min_brightness": 0,
+  "show_sms": true,
+  "sms_limit_for_screen": 5,
+  "custom_metrics": {
+    "sources": [
+      {
+        "type": "http_poll",
+        "name": "IpLocationCity",
+        "enabled": 1,
+        "config": {
+          "url": "http://ip-api.com/json/?fields=status,city,countryCode",
+          "method": "GET",
+          "interval": 300,
+          "timeout": 8,
+          "parser": "json:city",
+          "data_key": "IP_City"
+        }
+      },
+      {
+        "type": "http_poll",
+        "name": "IpLocationCountry",
+        "enabled": 1,
+        "config": {
+          "url": "http://ip-api.com/json/?fields=status,city,countryCode",
+          "method": "GET",
+          "interval": 300,
+          "timeout": 8,
+          "parser": "json:countryCode",
+          "data_key": "IP_Country"
+        }
+      }
+    ],
+    "global_settings": {
+      "enable_logging": 0,
+      "error_retry_interval": 0,
+      "max_retries": 0
+    }
+  }
+}

@@ -1,0 +1,1001 @@
+font      size  ascent  descent  line
+big           25      25        6    31
+clock         20      20        5    25
+clockBold     17      17        4    21
+colossal      62      63       15    78
+gigantic      48      49       12    61
+huge          34      34        8    42
+micro         10      10        2    12
+reg           18      18        4    22
+thin          18      18        4    22
+tiny          12      12        3    15
+unit          15      15        4    19
+unit_cjk      15      15        3    18
+
+pages: 6 (the last one is the GPS page: hidden until GPS is switched on)
+
+colours the SMS and Wi-Fi QR pages take from this template:
+  primary #FFFFFF  <- page0 #1 (text ThemeFigure)
+  accent  #FFFFFF  <- page0 #0 (fixed_text )
+  data    #FFFFFF  <- page0 #2 (text ThemeInfo)
+
+
+══ sample data "typical" (background #0D0D0D) ══
+── typical · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxWanDOWN ""              8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   49    4    6
+  31  text         WanDOWN                        24   40   87   21
+  32  icon         assets/svg/hline.svg           10   82  152    1
+  33  fixed_text   "upload"                       10   98   44   15
+  34  text         WanUP                          84   98   77   15
+  35  icon         assets/svg/hline.svg           10  118  152    1
+  36  fixed_text   "data used (gb)"               10  129  103   16
+  37  fixed_text   "today"                        10  146   38   15
+  38  text         DailyDataUsage                100  146   40   12
+  39  fixed_text   "month"                        10  168   37   12
+  40  text         MonthlyDataUsage               91  168   58   12
+  41  icon         assets/svg/hline.svg           10  188  152    1
+  42  fixed_text   "ping"                         11  202   29   15
+  43  fixed_text   "left"                         94  202   28   12
+  44  text         Ping0                          11  218   50   12
+  45  text         RemainingTime                  92  218   45   12
+  46  fixed_text   "press for next page"          11  248  141   15
+
+── typical · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "public ip"                    11   34   66   15
+  27  text         PUBLIC_IP                      10   50   90   11
+  28  fixed_text   "location"                     12   74   58   12
+  29  text         IP_Country                    149   74   15   12
+  30  text         IP_City                        10   88   77   15
+  31  fixed_text   "ping: baidu.com"              11  112  112   15
+  32  text         Ping0                          11  129   62   18
+  33  text         Ping0Rate                     137  137   32   11  close to the screen edge (x 137..169)
+  34  fixed_text   "TCP google.hk"                10  158   98   15
+  35  text         Ping1                          11  175   59   18
+  36  text         Ping1Rate                     141  183   24   11
+  37  icon         assets/svg/hline.svg           10  200  152    1
+  38  fixed_text   "wifi"                         10  214   28   11
+  39  text         WiFiClientsCount              133  214   14   12
+  40  fixed_text   "dhcp"                         10  236   30   15
+  41  text         DHCPClientsCount              134  236   13   12
+
+── typical · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "network"                      10   34   53   12
+  27  text         ModemNetworkInfo               10   49   97   12
+  28  fixed_text   "carrier"                      10   74   52   12
+  29  text         ISPName                        10   88  103   11
+  30  icon         assets/svg/hline.svg           10  108  152    1
+  31  fixed_text   "modem"                        10  122   38   12
+  32  text         ModemModel                     11  137   66   12
+  33  fixed_text   "wan"                          10  163   22    9
+  34  text         NetworkModeLabel               11  175   44   14
+  35  fixed_text   "sim"                          10  198   23   12
+  36  text         SimState                       10  213   22   12
+  37  fixed_text   "press for next page"          11  248  141   15
+
+── typical · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "cpu"                          10   33   22   12
+  27  cpu_bars     cpu_bars CpuUsages             10   48  155   28
+  28  fixed_text   "memory"                       10   89   45   12
+  29  hbar         hbar MemUsagePercent "0.7/16…  10  104  155   20
+  30  fixed_text   "storage"                      10  135   52   14
+  31  disk_bars    disk_bars                      10  152  155   20
+  32  icon         assets/svg/hline.svg           10  182  152    1
+  33  fixed_text   "temp"                         10  195   30   14
+  34  fixed_text   "fan"                          93  194   21   12
+  35  text         BoardTemperature               10  210   39   12
+  36  text         FanRPM                         93  210   13   12
+  37  fixed_text   "uptime"                       10  232   45   15
+  38  text         Uptime                         10  248   97   12
+
+── typical · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxRemainingTime ""        8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   53    4    6
+  31  text         RemainingTime                  24   43   85   24
+  32  fixed_text   "battery"                      11   88   52   15
+  33  hbar         hbar BatterySoc "69%"          10  108  155   22
+  34  fixed_text   "volts"                        10  146   37   12
+  35  text         BatteryVoltage                 95  146   62   12
+  36  fixed_text   "watts"                        10  169   37   11
+  37  text         BatteryWattage                100  168   56   12
+  38  fixed_text   "dc in"                        10  190   37   12
+  39  text         DCVoltage                     102  190   49   12
+  40  fixed_text   "os"                           10  213   15    9
+  41  text         OSVersion                      35  210  104   14
+  42  fixed_text   "sn"                           10  227   15    9
+  43  text         SN                             35  224   59   12
+  44  fixed_text   "press for next page"          11  248  141   15
+
+── typical · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                       38   54   93   58
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                         32  127   39   18
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                       125  129   30    8
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                    32  159   35   12
+   8  text         GpsFix                        102  161   25   10
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                        32  191   60   12
+  11  text         GpsLat                         10  221   93   10
+  12  text         GpsLon                         10  247   93   10
+
+→ typical: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\codex-light\typical
+
+══ sample data "edge" (background #0D0D0D) ══
+── edge · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxWanDOWN ""              8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   49    4    6
+  31  text         WanDOWN                        24   40  116   21
+  32  icon         assets/svg/hline.svg           10   82  152    1
+  33  fixed_text   "upload"                       10   98   44   15
+  34  text         WanUP                          75   98   94   15  close to the screen edge (x 75..169)
+  35  icon         assets/svg/hline.svg           10  118  152    1
+  36  fixed_text   "data used (gb)"               10  129  103   16
+  37  fixed_text   "today"                        10  146   38   15
+  38  text         DailyDataUsage                 73  146   93   12
+  39  fixed_text   "month"                        10  168   37   12
+  40  text         MonthlyDataUsage               72  168   95   12
+  41  icon         assets/svg/hline.svg           10  188  152    1
+  42  fixed_text   "ping"                         11  202   29   15
+  43  fixed_text   "left"                         94  202   28   12
+  44  text         Ping0                          10  218   66   12
+  45  text         RemainingTime                  92  218   71   12
+  46  fixed_text   "press for next page"          11  248  141   15
+
+── edge · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "public ip"                    11   34   66   15
+  27  text         PUBLIC_IP                      10   50  112   11
+  28  fixed_text   "location"                     12   74   58   12
+  29  text         IP_Country                    149   74   15   12
+  30  text         IP_City                        10   88  121   11
+  31  fixed_text   "ping: baidu.com"              11  112  112   15
+  32  text         Ping0                          11  129   82   18
+  33  text         Ping0Rate                     144  137   17   11
+  34  fixed_text   "TCP google.hk"                10  158   98   15
+  35  text         Ping1                          10  175   93   18
+  36  text         Ping1Rate                     137  183   32   11  close to the screen edge (x 137..169)
+  37  icon         assets/svg/hline.svg           10  200  152    1
+  38  fixed_text   "wifi"                         10  214   28   11
+  39  text         WiFiClientsCount              122  214   36   12
+  40  fixed_text   "dhcp"                         10  236   30   15
+  41  text         DHCPClientsCount              119  236   43   12
+
+── edge · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "network"                      10   34   53   12
+  27  text         ModemNetworkInfo               10   49  105   12
+  28  fixed_text   "carrier"                      10   74   52   12
+  29  text         ISPName                        10   88  129   11
+  30  icon         assets/svg/hline.svg           10  108  152    1
+  31  fixed_text   "modem"                        10  122   38   12
+  32  text         ModemModel                     11  137   66   12
+  33  fixed_text   "wan"                          10  163   22    9
+  34  text         NetworkModeLabel               10  175   52   14
+  35  fixed_text   "sim"                          10  198   23   12
+  36  text         SimState                       10  213   22   12
+  37  fixed_text   "press for next page"          11  248  141   15
+
+── edge · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "cpu"                          10   33   22   12
+  27  cpu_bars     cpu_bars CpuUsages             10   48  155   28
+  28  fixed_text   "memory"                       10   89   45   12
+  29  hbar         hbar MemUsagePercent "0.1/4G…  10  104  155   20
+  30  fixed_text   "storage"                      10  135   52   14
+  31  disk_bars    disk_bars                      10  152  155   20
+  32  icon         assets/svg/hline.svg           10  182  152    1
+  33  fixed_text   "temp"                         10  195   30   14
+  34  fixed_text   "fan"                          93  194   21   12
+  35  text         BoardTemperature               11  210   42   12
+  36  text         FanRPM                         93  210   58   12
+  37  fixed_text   "uptime"                       10  232   45   15
+  38  text         Uptime                         10  248  120   12
+
+── edge · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxRemainingTime ""        8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   53    4    6
+  31  text         RemainingTime                  24   43  133   24
+  32  fixed_text   "battery"                      11   88   52   15
+  33  hbar         hbar BatterySoc "1%"           10  108  155   22
+  34  fixed_text   "volts"                        10  146   37   12
+  35  text         BatteryVoltage                 95  146   64   12
+  36  fixed_text   "watts"                        10  169   37   11
+  37  text         BatteryWattage                 94  168   68   12
+  38  fixed_text   "dc in"                        10  190   37   12
+  39  text         DCVoltage                      95  190   64   12
+  40  fixed_text   "os"                           10  213   15    9
+  41  text         OSVersion                      35  210  104   14
+  42  fixed_text   "sn"                           10  227   15    9
+  43  text         SN                             35  224   59   12
+  44  fixed_text   "press for next page"          11  248  141   15
+
+── edge · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ edge: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\codex-light\edge
+
+══ sample data "worst" (background #0D0D0D) ══
+── worst · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxWanDOWN ""              8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   49    4    6
+  31  text         WanDOWN                        25   40   97   21
+  32  icon         assets/svg/hline.svg           10   82  152    1
+  33  fixed_text   "upload"                       10   98   44   15
+  34  text         WanUP                          82   98   81   15
+  35  icon         assets/svg/hline.svg           10  118  152    1
+  36  fixed_text   "data used (gb)"               10  129  103   16
+  37  fixed_text   "today"                        10  146   38   15
+  38  text         DailyDataUsage                 86  146   68   12
+  39  fixed_text   "month"                        10  168   37   12
+  40  text         MonthlyDataUsage               78  168   84   12
+  41  icon         assets/svg/hline.svg           10  188  152    1
+  42  fixed_text   "ping"                         11  202   29   15
+  43  fixed_text   "left"                         94  202   28   12
+  44  text         Ping0                          10  218   58   12
+  45  text         RemainingTime                  92  218   56   12
+  46  fixed_text   "press for next page"          11  248  141   15
+
+── worst · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "public ip"                    11   34   66   15  OVERLAP with #27
+  27  text         PUBLIC_IP                      10   45  155   18  TICKER 293px wide in 155px: scrolls; OVERLAP with #26
+  28  fixed_text   "location"                     12   74   58   12
+  29  text         IP_Country                    149   74   15   11
+  30  text         IP_City                        10   88  151   11
+  31  fixed_text   "ping: baidu.com"              11  112  112   15
+  32  text         Ping0                          11  129   71   18
+  33  text         Ping0Rate                     137  137   32   11  close to the screen edge (x 137..169)
+  34  fixed_text   "TCP google.hk"                10  158   98   15
+  35  text         Ping1                          11  175   19   18  timeout: drawn as a red X
+  36  text         Ping1Rate                     141  183   24   11
+  37  icon         assets/svg/hline.svg           10  200  152    1
+  38  fixed_text   "wifi"                         10  214   28   11
+  39  text         WiFiClientsCount              128  214   25   12
+  40  fixed_text   "dhcp"                         10  236   30   15
+  41  text         DHCPClientsCount              123  236   35   12
+
+── worst · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "network"                      10   34   53   12
+  27  text         ModemNetworkInfo               11   49  119   12
+  28  fixed_text   "carrier"                      10   74   52   12
+  29  text         ISPName                        11   87   59   14
+  30  icon         assets/svg/hline.svg           10  108  152    1
+  31  fixed_text   "modem"                        10  122   38   12
+  32  text         ModemModel                     11  137   66   12
+  33  fixed_text   "wan"                          10  163   22    9
+  34  text         NetworkModeLabel               11  175   81   14
+  35  fixed_text   "sim"                          10  198   23   12
+  36  text         SimState                       10  213   15   12
+  37  fixed_text   "press for next page"          11  248  141   15
+
+── worst · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "cpu"                          10   33   22   12
+  27  cpu_bars     cpu_bars CpuUsages             10   48  155   28
+  28  fixed_text   "memory"                       10   89   45   12
+  29  hbar         hbar MemUsagePercent "15.9/1…  10  104  155   20
+  30  fixed_text   "storage"                      10  135   52   14
+  31  disk_bars    disk_bars                      10  152  155   20
+  32  icon         assets/svg/hline.svg           10  182  152    1
+  33  fixed_text   "temp"                         10  195   30   14
+  34  fixed_text   "fan"                          93  194   21   12
+  35  text         BoardTemperature               10  210   46   12
+  36  text         FanRPM                         92  210   59   12
+  37  fixed_text   "uptime"                       10  232   45   15
+  38  text         Uptime                         10  248  120   12
+
+── worst · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxRemainingTime ""        8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   53    4    6
+  31  text         RemainingTime                  24   43  104   24
+  32  fixed_text   "battery"                      11   88   52   15
+  33  hbar         hbar BatterySoc "100%"         10  108  155   22
+  34  fixed_text   "volts"                        10  146   37   12
+  35  text         BatteryVoltage                 96  146   62   12
+  36  fixed_text   "watts"                        10  169   37   11
+  37  text         BatteryWattage                104  168   48   12
+  38  fixed_text   "dc in"                        10  190   37   12
+  39  text         DCVoltage                      98  190   57   12
+  40  fixed_text   "os"                           10  213   15    9
+  41  text         OSVersion                      34  206  131   18  TICKER 195px wide in 131px: scrolls
+  42  fixed_text   "sn"                           10  227   15    9
+  43  text         SN                             35  224  111   12
+  44  fixed_text   "press for next page"          11  248  141   15
+
+── worst · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ worst: 3 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\codex-light\worst
+
+══ sample data "spare" (background #0D0D0D) ══
+── spare · page0 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxWanDOWN ""              8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   49    4    6
+  31  text         WanDOWN                        25   40  103   21
+  32  icon         assets/svg/hline.svg           10   82  152    1
+  33  fixed_text   "upload"                       10   98   44   15
+  34  text         WanUP                          81   98   84   15
+  35  icon         assets/svg/hline.svg           10  118  152    1
+  36  fixed_text   "data used (gb)"               10  129  103   16
+  37  fixed_text   "today"                        10  146   38   15
+  38  text         DailyDataUsage                 97  146   47   12
+  39  fixed_text   "month"                        10  168   37   12
+  40  text         MonthlyDataUsage               97  168   47   12
+  41  icon         assets/svg/hline.svg           10  188  152    1
+  42  fixed_text   "ping"                         11  202   29   15
+  43  fixed_text   "left"                         94  202   28   12
+  44  text         Ping0                          10  218   14   12  timeout: drawn as a red X
+  45  text         RemainingTime                   -    -    -    -  hidden: nothing to show
+  46  fixed_text   "press for next page"          11  248  141   15
+
+── spare · page1 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "public ip"                    11   34   66   15
+  27  text         PUBLIC_IP                      10   49   23   14
+  28  fixed_text   "location"                     12   74   58   12
+  29  text         IP_Country                      -    -    -    -  no sample value; hidden: nothing to show
+  30  text         IP_City                         -    -    -    -  no sample value; hidden: nothing to show
+  31  fixed_text   "ping: baidu.com"              11  112  112   15
+  32  text         Ping0                          11  129   19   18  timeout: drawn as a red X
+  33  text         Ping0Rate                     144  137   17   11
+  34  fixed_text   "TCP google.hk"                10  158   98   15
+  35  text         Ping1                          11  175   41   18
+  36  text         Ping1Rate                     141  183   24   11
+  37  icon         assets/svg/hline.svg           10  200  152    1
+  38  fixed_text   "wifi"                         10  214   28   11
+  39  text         WiFiClientsCount              134  214   13   12
+  40  fixed_text   "dhcp"                         10  236   30   15
+  41  text         DHCPClientsCount              134  236   13   12
+
+── spare · page2 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "network"                      10   34   53   12
+  27  text         ModemNetworkInfo                -    -    -    -  hidden: nothing to show
+  28  fixed_text   "carrier"                      10   74   52   12
+  29  text         ISPName                        10   89   32   10
+  30  icon         assets/svg/hline.svg           10  108  152    1
+  31  fixed_text   "modem"                        10  122   38   12
+  32  text         ModemModel                     11  137   66   12
+  33  fixed_text   "wan"                          10  163   22    9
+  34  text         NetworkModeLabel               10  175   15   12
+  35  fixed_text   "sim"                          10  198   23   12
+  36  text         SimState                       10  213   15   12
+  37  fixed_text   "press for next page"          11  248  141   15
+
+── spare · page3 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  fixed_text   "cpu"                          10   33   22   12
+  27  cpu_bars     cpu_bars CpuUsages             10   48  155   28
+  28  fixed_text   "memory"                       10   89   45   12
+  29  hbar         hbar MemUsagePercent "0.6/4G…  10  104  155   20
+  30  fixed_text   "storage"                      10  135   52   14
+  31  disk_bars    disk_bars                      10  152  155   20
+  32  icon         assets/svg/hline.svg           10  182  152    1
+  33  fixed_text   "temp"                         10  195   30   14
+  34  fixed_text   "fan"                          93  194   21   12
+  35  text         BoardTemperature               11  210   33   12
+  36  text         FanRPM                         93  210   38   12
+  37  fixed_text   "uptime"                       10  232   45   15
+  38  text         Uptime                         10  249   22   11
+
+── spare · page4 ──
+   #  type         what                           x    y    w    h  flags
+   0  fixed_text   theme: label colour             -    -    -    -  disabled
+   1  text         theme: figure colour            -    -    -    -  disabled
+   2  text         theme: info colour              -    -    -    -  disabled
+   3  fixed_text   "███████████▌"                  0    0  172   15  close to the screen edge (x 0..173)
+   4  fixed_text   "███████████▌"                  0   13  172   15  close to the screen edge (x 0..173)
+   5  fixed_text   "███████████▌"                  0   26  172   15  close to the screen edge (x 0..173)
+   6  fixed_text   "███████████▌"                  0   39  172   15  close to the screen edge (x 0..173)
+   7  fixed_text   "███████████▌"                  0   52  172   15  close to the screen edge (x 0..173)
+   8  fixed_text   "███████████▌"                  0   65  172   15  close to the screen edge (x 0..173)
+   9  fixed_text   "███████████▌"                  0   78  172   15  close to the screen edge (x 0..173)
+  10  fixed_text   "███████████▌"                  0   91  172   15  close to the screen edge (x 0..173)
+  11  fixed_text   "███████████▌"                  0  104  172   15  close to the screen edge (x 0..173)
+  12  fixed_text   "███████████▌"                  0  117  172   15  close to the screen edge (x 0..173)
+  13  fixed_text   "███████████▌"                  0  130  172   15  close to the screen edge (x 0..173)
+  14  fixed_text   "███████████▌"                  0  143  172   15  close to the screen edge (x 0..173)
+  15  fixed_text   "███████████▌"                  0  156  172   15  close to the screen edge (x 0..173)
+  16  fixed_text   "███████████▌"                  0  169  172   15  close to the screen edge (x 0..173)
+  17  fixed_text   "███████████▌"                  0  182  172   15  close to the screen edge (x 0..173)
+  18  fixed_text   "███████████▌"                  0  195  172   15  close to the screen edge (x 0..173)
+  19  fixed_text   "███████████▌"                  0  208  172   15  close to the screen edge (x 0..173)
+  20  fixed_text   "███████████▌"                  0  221  172   15  close to the screen edge (x 0..173)
+  21  fixed_text   "███████████▌"                  0  234  172   15  close to the screen edge (x 0..173)
+  22  fixed_text   "███████████▌"                  0  247  172   15  close to the screen edge (x 0..173)
+  23  fixed_text   "███████████▌"                  0  260  172    6  close to the screen edge (x 0..173)
+  24  fixed_text   "codex"                        10    8   37   12
+  25  icon         assets/svg/hline.svg           10   22  152    1
+  26  hbar         hbar BoxRemainingTime ""        8   28  156   46  outlined frame
+  27  fixed_text   "██████████"                   11   31  150   15
+  28  fixed_text   "██████████"                   11   44  150   15
+  29  fixed_text   "██████████"                   11   57  150   15
+  30  fixed_text   "›"                            14   53    4    6
+  31  text         RemainingTime                   -    -    -    -  hidden: nothing to show
+  32  fixed_text   "battery"                      11   88   52   15
+  33  hbar         hbar BatterySoc "12%"          10  108  155   22
+  34  fixed_text   "volts"                        10  146   37   12
+  35  text         BatteryVoltage                100  146   54   12
+  36  fixed_text   "watts"                        10  169   37   11
+  37  text         BatteryWattage                102  168   52   12
+  38  fixed_text   "dc in"                        10  190   37   12
+  39  text         DCVoltage                      85  190   84   12  close to the screen edge (x 85..169)
+  40  fixed_text   "os"                           10  213   15    9
+  41  text         OSVersion                      34  210   23   14
+  42  fixed_text   "sn"                           10  227   15    9
+  43  text         SN                             34  224   52   12
+  44  fixed_text   "press for next page"          11  248  141   15
+
+── spare · page5 ──
+   #  type         what                           x    y    w    h  flags
+   0  graph        graph gps_compass               0    4  172   46  not simulated; occupies its box; close to the screen edge (x 0..172)
+   1  text         GpsSpeed                        -    -    -    -  no sample value; hidden: nothing to show
+   2  icon         assets/svg/mountain.svg         6  129   22   18
+   3  text         GpsAlt                          -    -    -    -  no sample value; hidden: nothing to show
+   4  icon         assets/svg/satellite.svg      103  128   18   18
+   5  text         GpsSats                         -    -    -    -  no sample value; hidden: nothing to show
+   6  icon         assets/svg/crosshair.svg        8  157   19   19
+   7  text         GpsAccuracy                     -    -    -    -  no sample value; hidden: nothing to show
+   8  text         GpsFix                          -    -    -    -  no sample value; hidden: nothing to show
+   9  icon         assets/svg/route.svg            6  187   22   18
+  10  text         GpsTrip                         -    -    -    -  no sample value; hidden: nothing to show
+  11  text         GpsLat                          -    -    -    -  no sample value; hidden: nothing to show
+  12  text         GpsLon                          -    -    -    -  no sample value; hidden: nothing to show
+
+→ spare: 0 element(s) with errors; images in E:\光影猫\screen-design\styles\previews\codex-light\spare
